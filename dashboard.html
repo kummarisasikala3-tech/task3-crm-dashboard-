@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CRM Dashboard</title>
+  <style>
+    body { margin:0; font-family:Arial, sans-serif; display:flex; }
+    .sidebar {
+      width:220px; background:#2c3e50; color:#fff; height:100vh; padding:20px;
+    }
+    .sidebar h2 { margin-bottom:30px; }
+    .sidebar a { display:block; color:#fff; text-decoration:none; margin:15px 0; }
+    .main {
+      flex:1; background:#f4f4f4; padding:20px;
+    }
+    .topbar {
+      background:#fff; padding:15px; margin-bottom:20px;
+      display:flex; justify-content:space-between; align-items:center;
+      box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    }
+    .panel {
+      background:#fff; padding:20px; margin-bottom:20px;
+      border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    }
+    .pipeline { display:flex; gap:20px; }
+    .stage {
+      flex:1; background:#ecf0f1; padding:10px; border-radius:6px;
+    }
+    .stage h3 { text-align:center; }
+    .client-table, .task-list { width:100%; border-collapse:collapse; }
+    .client-table th, .client-table td {
+      border:1px solid #ccc; padding:8px; text-align:left;
+    }
+    .task-list li { margin:8px 0; }
+  </style>
+</head>
+<body>
+
+<div class="sidebar">
+  <h2>CRM</h2>
+  <a href="#">Leads</a>
+  <a href="#">Clients</a>
+  <a href="#">Tasks</a>
+  <a href="#">Settings</a>
+</div>
+
+<div class="main">
+  <div class="topbar">
+    <input type="text" placeholder="Search...">
+    <div>🔔 Profile</div>
+  </div>
+
+  <div class="panel">
+    <h2>Lead Pipeline</h2>
+    <div class="pipeline">
+      <div class="stage"><h3>New</h3><p>Lead A</p><p>Lead B</p></div>
+      <div class="stage"><h3>Contacted</h3><p>Lead C</p></div>
+      <div class="stage"><h3>Proposal</h3><p>Lead D</p></div>
+      <div class="stage"><h3>Closed</h3><p>Lead E</p></div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>Client List</h2>
+    <table class="client-table">
+      <tr><th>Name</th><th>Company</th><th>Status</th></tr>
+      <tr><td>John Doe</td><td>ABC Corp</td><td>Active</td></tr>
+      <tr><td>Jane Smith</td><td>XYZ Ltd</td><td>Pending</td></tr>
+    </table>
+  </div>
+
+  <div class="panel">
+    <h2>Tasks</h2>
+    <ul class="task-list">
+      <li>Follow up with Lead A</li>
+      <li>Send proposal to Lead D</li>
+      <li>Reminder: Call Client XYZ</li>
+    </ul>
+  </div>
+</div>
+
+</body>
+</html>
